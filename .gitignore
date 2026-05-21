@@ -1,0 +1,11 @@
+*.asv
+*.m~
+*.autosave
+*.fig
+slprj/
+*.slxc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
